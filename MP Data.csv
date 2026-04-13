@@ -1,0 +1,11 @@
+CitizenID,FullName,AadhaarNumber,PANNumber,MobileNumber,EmailAddress,DateOfBirth,Address,City,State,PINCode,BankAccountNo,IFSCCode
+1,Suresh Verma,112233445566,AAAAA1111A,8765432101,suresh.verma@gmail.com,15-04-1983,"MP Nagar, Bhopal",Bhopal,Madhya Pradesh,462001,11223344556677,SBIN0011223
+2,Anjali Gupta,223344556677,BBBBB2222B,8765432102,anjali.gupta@gmail.com,20-05-1991,"Indore Main Road, Indore",Indore,Madhya Pradesh,452001,22334455667788,HDFC0022334
+3,Rohit Sharma,334455667788,CCCCC3333C,8765432103,rohit.sharma@gmail.com,25-06-1989,"Gwalior Fort, Gwalior",Gwalior,Madhya Pradesh,474001,33445566778899,ICIC0033445
+4,Neha Tripathi,445566778899,DDDDD4444D,8765432104,neha.tripathi@gmail.com,10-09-1985,"Jabalpur Market, Jabalpur",Jabalpur,Madhya Pradesh,482001,44556677889900,AXIS0044556
+5,Pankaj Jain,556677889900,EEEEE5555E,8765432105,pankaj.jain@gmail.com,30-11-1992,"Satna Road, Satna",Satna,Madhya Pradesh,485001,55667788990011,PNB0055667
+6,Kavita Sharma,667788990011,FFFFF6666F,8765432106,kavita.sharma@gmail.com,15-01-1994,"Rewa Main Market, Rewa",Rewa,Madhya Pradesh,486001,66778899001122,BOI0066778
+7,Ankur Tiwari,778899001122,GGGGG7777G,8765432107,ankur.tiwari@gmail.com,08-07-1986,"Ratlam Central, Ratlam",Ratlam,Madhya Pradesh,457001,77889900112233,UBI0077889
+8,Preeti Chaturvedi,889900112233,HHHHH8888H,8765432108,preeti.chaturvedi@gmail.com,18-08-1990,"Shivpuri Road, Shivpuri",Shivpuri,Madhya Pradesh,473001,88990011223344,IDBI0088990
+9,Amit Pandey,990011223344,IIIII9999I,8765432109,amit.pandey@gmail.com,01-12-1987,"Ujjain Temple Road, Ujjain",Ujjain,Madhya Pradesh,456001,99001122334455,CBI0099001
+10,Ruchi Saxena,1122334455,JJJJJ0000J,8765432110,ruchi.saxena@gmail.com,22-03-1995,"Bhind Main Market, Bhind",Bhind,Madhya Pradesh,477001,112233445566,BOB0001122
